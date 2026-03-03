@@ -1,0 +1,295 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<web-app xmlns="https://jakarta.ee/xml/ns/jakartaee"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="https://jakarta.ee/xml/ns/jakartaee
+                             https://jakarta.ee/xml/ns/jakartaee/web-app_6_0.xsd"
+         version="6.0"
+         metadata-complete="true">
+
+    
+
+   
+    <welcome-file-list>
+        <welcome-file>login.jsp</welcome-file>
+        
+    </welcome-file-list>
+    
+    
+    <context-param>
+		<param-name>lang1</param-name>
+		<param-value>C Language</param-value>
+	</context-param>
+	<context-param>
+		<param-name>lang2</param-name>
+		<param-value>C++ Language</param-value>
+	</context-param>
+	<context-param>
+		<param-name>lang3</param-name>
+		<param-value>CoreJava</param-value>
+	</context-param>
+	<context-param>
+		<param-name>lang4</param-name>
+		<param-value>Python</param-value>
+	</context-param>
+	<context-param>
+		<param-name>lang5</param-name>
+		<param-value>Jsp-Servlet</param-value>
+	</context-param>
+    
+
+    
+    <servlet>
+        <servlet-name>HelloServlet</servlet-name>
+        <servlet-class>com.royal.controller.HelloServlet</servlet-class>
+    </servlet>
+
+   
+    <servlet-mapping>
+		<servlet-name>HelloServlet</servlet-name>
+		<url-pattern>/abc</url-pattern>
+	</servlet-mapping>
+	
+	
+	<servlet>
+        <servlet-name>FirstServlet</servlet-name>
+        <servlet-class>com.royal.controller.FirstServlet</servlet-class>
+    </servlet>
+
+   
+    <servlet-mapping>
+		<servlet-name>FirstServlet</servlet-name>
+		<url-pattern>/FirstServlet</url-pattern>
+	</servlet-mapping>
+	
+	<servlet>
+        <servlet-name>DiamondServlet</servlet-name>
+        <servlet-class>com.royal.controller.DiamondServlet</servlet-class>
+    </servlet>
+
+   
+    <servlet-mapping>
+		<servlet-name>DiamondServlet</servlet-name>
+		<url-pattern>/DiamondServlet</url-pattern>
+	</servlet-mapping>
+    
+    <servlet>
+		<servlet-name>LoginServlet</servlet-name>
+		<servlet-class>com.royal.controller.LoginServlet</servlet-class>
+	</servlet>
+	<servlet-mapping>
+		<servlet-name>LoginServlet</servlet-name>
+		<url-pattern>/loginServlet</url-pattern>	
+	</servlet-mapping>
+	
+	<servlet>
+        <servlet-name>demo</servlet-name>
+        <servlet-class>com.royal.controller.Demo</servlet-class>
+    </servlet>
+
+   
+    <servlet-mapping>
+		<servlet-name>demo</servlet-name>
+		<url-pattern>/demo</url-pattern>
+	</servlet-mapping>
+	
+	<servlet>
+        <servlet-name>StudentServlet</servlet-name>
+        <servlet-class>com.royal.controller.StudentServlet</servlet-class>
+    </servlet>
+
+   
+    <servlet-mapping>
+		<servlet-name>StudentServlet</servlet-name>
+		<url-pattern>/StudentServlet</url-pattern>
+	</servlet-mapping>
+	
+	<servlet>
+        <servlet-name>InitParam</servlet-name>
+        <servlet-class>com.royal.controller.InitParam</servlet-class>
+        
+        <init-param>
+        	<param-name>urlName</param-name>
+        	<param-value>jdbc:mysql://localhost:3306/genlj24</param-value>
+        </init-param>
+        <init-param>
+        	<param-name>driverClass </param-name>
+        	<param-value>com.mysql.cj.jdbc.Driver</param-value>
+        </init-param>
+        <init-param>
+        	<param-name>userName </param-name>
+        	<param-value>deep</param-value>
+        </init-param>
+        <init-param>
+        	<param-name>password </param-name>
+        	<param-value>root</param-value>
+        </init-param>
+    </servlet>
+
+   
+    <servlet-mapping>
+		<servlet-name>InitParam</servlet-name>
+		<url-pattern>/InitParam</url-pattern>
+	</servlet-mapping>
+	
+	<servlet>
+        <servlet-name>ConfigInitParam</servlet-name>
+        <servlet-class>com.royal.controller.ConfigInitParam</servlet-class>
+        
+        <init-param>
+        	<param-name>urlName</param-name>
+        	<param-value>jdbc:mysql://localhost:3306/genlj24</param-value>
+        </init-param>
+        <init-param>
+        	<param-name>driverClass </param-name>
+        	<param-value>com.mysql.cj.jdbc.Driver</param-value>
+        </init-param>
+        <init-param>
+        	<param-name>userName </param-name>
+        	<param-value>deep</param-value>
+        </init-param>
+        <init-param>
+        	<param-name>password </param-name>
+        	<param-value>root</param-value>
+        </init-param>
+    </servlet>
+
+   
+    <servlet-mapping>
+		<servlet-name>ConfigInitParam</servlet-name>
+		<url-pattern>/ConfigInitParam</url-pattern>
+	</servlet-mapping>
+	
+	<servlet>
+        <servlet-name>Context</servlet-name>
+        <servlet-class>com.royal.controller.Context</servlet-class>
+    </servlet>
+
+   
+    <servlet-mapping>
+		<servlet-name>Context</servlet-name>
+		<url-pattern>/Context</url-pattern>
+	</servlet-mapping>
+	
+	<servlet>
+        <servlet-name>DataSharingScopeRequest</servlet-name>
+        <servlet-class>com.royal.controller.DataSharingScopeRequest</servlet-class>
+    </servlet>
+
+   
+    <servlet-mapping>
+		<servlet-name>DataSharingScopeRequest</servlet-name>
+		<url-pattern>/DataSharingScopeRequest</url-pattern>
+	</servlet-mapping>
+	
+	<servlet>
+        <servlet-name>DataSharingScopeRequest2</servlet-name>
+        <servlet-class>com.royal.controller.DataSharingScopeRequest2</servlet-class>
+    </servlet>
+
+   
+    <servlet-mapping>
+		<servlet-name>DataSharingScopeRequest2</servlet-name>
+		<url-pattern>/DataSharingScopeRequest2</url-pattern>
+	</servlet-mapping>
+	
+	<servlet>
+        <servlet-name>DataSharingScopeSession</servlet-name>
+        <servlet-class>com.royal.controller.DataSharingScopeSession</servlet-class>
+    </servlet>
+
+   
+    <servlet-mapping>
+		<servlet-name>DataSharingScopeSession</servlet-name>
+		<url-pattern>/DataSharingScopeSession</url-pattern>
+	</servlet-mapping>
+	
+	<servlet>
+        <servlet-name>DataSharingScopeSession2</servlet-name>
+        <servlet-class>com.royal.controller.DataSharingScopeSession2</servlet-class>
+    </servlet>
+
+   
+    <servlet-mapping>
+		<servlet-name>DataSharingScopeSession2</servlet-name>
+		<url-pattern>/DataSharingScopeSession2</url-pattern>
+	</servlet-mapping>
+	
+	
+	<servlet>
+        <servlet-name>InsertStudentServlet</servlet-name>
+        <servlet-class>com.royal.controller.InsertStudentServlet</servlet-class>
+    </servlet>
+
+   
+    <servlet-mapping>
+		<servlet-name>InsertStudentServlet</servlet-name>
+		<url-pattern>/InsertStudentServlet</url-pattern>
+	</servlet-mapping>
+	
+    
+    <servlet>
+        <servlet-name>ListStudentServlet</servlet-name>
+        <servlet-class>com.royal.controller.ListStudentServlet</servlet-class>
+    </servlet>
+
+   
+    <servlet-mapping>
+		<servlet-name>ListStudentServlet</servlet-name>
+		<url-pattern>/ListStudentServlet</url-pattern>
+	</servlet-mapping>
+    
+    <servlet>
+        <servlet-name>DeleteStudentServlet</servlet-name>
+        <servlet-class>com.royal.controller.DeleteStudentServlet</servlet-class>
+    </servlet>  
+    <servlet-mapping>
+		<servlet-name>DeleteStudentServlet</servlet-name>
+		<url-pattern>/DeleteStudentServlet</url-pattern>
+	</servlet-mapping>
+    
+    
+   
+    <servlet>
+        <servlet-name>UpdateStudentServlet</servlet-name>
+        <servlet-class>com.royal.controller.UpdateStudentServlet</servlet-class>
+    </servlet>
+	<servlet-mapping>
+		<servlet-name>UpdateStudentServlet</servlet-name>
+		<url-pattern>/UpdateStudentServlet</url-pattern>	
+	</servlet-mapping>
+   
+    <servlet>
+		<servlet-name>EditStudentServlet</servlet-name>
+		<servlet-class>com.royal.controller.EditStudentServlet</servlet-class>
+	</servlet>
+	<servlet-mapping>
+		<servlet-name>EditStudentServlet</servlet-name>
+		<url-pattern>/EditStudentServlet</url-pattern>	
+	</servlet-mapping>
+	
+	
+	
+	<servlet>
+		<servlet-name>LogoutServlet</servlet-name>
+		<servlet-class>com.royal.controller.LogoutServlet</servlet-class>
+	</servlet>
+	<servlet-mapping>
+		<servlet-name>LogoutServlet</servlet-name>
+		<url-pattern>/LogoutServlet</url-pattern>	
+	</servlet-mapping>
+	
+	<servlet>
+		<servlet-name>LoginServlet</servlet-name>
+		<servlet-class>com.royal.controller.LoginServlet</servlet-class>
+	</servlet>
+	<servlet-mapping>
+		<servlet-name>LoginServlet</servlet-name>
+		<url-pattern>/LoginServlet</url-pattern>	
+	</servlet-mapping>
+	
+	
+	
+	   
+   
+    
+</web-app>
